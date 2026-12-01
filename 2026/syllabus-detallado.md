@@ -178,19 +178,19 @@ M3 abarca las sesiones 4–10 y suma 7 sesiones · 21h · 2 ECTS.
 
 **Contenido abordado:** Probes, ReplicaSets y almacenamiento.
 
-**Continuación:** Deployments, ConfigMaps, Secrets, Jobs y CronJobs quedan programados para la sesión 9.
+**Continuación:** Deployments, DaemonSets, StatefulSets, ConfigMaps, Secrets, Jobs y CronJobs quedan programados para la sesión 9.
 
-**Ampliación opcional:** Selectores y adopción de Pods, rolling update manual con ReplicaSets, StatefulSet, DaemonSet, scheduling y estrategias de despliegue.
+**Ampliación opcional:** Selectores y adopción de Pods, rolling update manual con ReplicaSets, scheduling y estrategias de despliegue.
 
-### Sesión 9 · Persistencia en Kubernetes
+### Sesión 9 · Aplicaciones en Kubernetes
 
 **Fecha:** 01/12/2026 · 18:00–21:00 · **Docente:** Rael Garcia.
 
-**Objetivo:** Gestionar aplicaciones y su configuración, mantener datos y comprender las necesidades de workloads con estado.
+**Objetivo:** Gestionar aplicaciones y su configuración con distintos controladores, comprendiendo la persistencia necesaria para workloads con estado.
 
-**Contenido principal:** Deployments, ConfigMaps y Secrets; Jobs y CronJobs, al menos mediante demostración docente. Retomar persistencia: volúmenes, PV/PVC, StorageClass, aprovisionamiento dinámico, CSI, StatefulSet y afinidad relevante para almacenamiento.
+**Contenido principal:** Deployments, DaemonSets y StatefulSets; Jobs y CronJobs; ConfigMaps y Secrets. Retomar en contexto de las aplicaciones con estado los volúmenes, PV/PVC, StorageClass, aprovisionamiento dinámico, CSI y afinidad relevante para almacenamiento.
 
-**Práctica / evidencia:** Actualizar una aplicación con Deployment y configurar ConfigMaps y Secrets; practicar Jobs y CronJobs de forma guiada si queda tiempo o seguir la demostración docente. Añadir persistencia, recrear un Pod y verificar datos y comportamiento del workload.
+**Práctica / evidencia:** Actualizar una aplicación con Deployment y configurar ConfigMaps y Secrets; abordar DaemonSets, StatefulSets, Jobs y CronJobs mediante práctica guiada o demostración docente. Retomar persistencia para una aplicación con estado, recrear un Pod y verificar datos y comportamiento.
 
 **Ampliación:** Actualización en vivo de ConfigMap, práctica adicional de Jobs y CronJobs, snapshots/cloning y afinidad avanzada.
 
@@ -595,8 +595,8 @@ Material complementario para profundizar mediante trabajo autónomo o formación
 - **Sesión 5 · Contenedores II: Docker, sistema de ficheros, redes, volúmenes y Compose:** Optimización avanzada de imágenes y escenarios complejos de Compose y diagnóstico.
 - **Sesión 6 · Arquitectura de Kubernetes:** Integración OIDC avanzada; el montaje interno se aborda en la sesión de clúster desde cero.
 - **Sesión 7 · Aplicaciones en Kubernetes: workloads, configuración y recursos:** Catálogo exhaustivo de controladores y scheduling avanzado.
-- **Sesión 8 · Persistencia en Kubernetes: almacenamiento y aplicaciones con estado:** Snapshots/cloning avanzados; comparación exhaustiva de drivers y afinidad avanzada.
-- **Sesión 9 · EKS y networking en Kubernetes: comunicación y exposición de servicios:** Instalación/comparación de múltiples CNI; catálogo completo de rutas; networking avanzado se desarrolla con Traefik/Istio.
+- **Sesión 9 · Aplicaciones en Kubernetes:** Snapshots/cloning avanzados; comparación exhaustiva de drivers y afinidad avanzada.
+- **EKS y networking en Kubernetes:** Instalación/comparación de múltiples CNI; catálogo completo de rutas; networking avanzado se desarrolla con Traefik/Istio.
 - **Sesión 10 · Construcción de un clúster Kubernetes componente a componente:** Kubernetes the hard way completo sin ayudas; operación HA y recuperación avanzada.
 - **Sesión 11 · Kubernetes en Azure: AKS:** Instalación independiente y operación avanzada de AKS; comparación opcional con un clúster AWS autogestionado mediante kOps.
 - **Sesión 12 · Kubernetes en GCP: GKE:** Instalación independiente y operación avanzada de GKE; catálogo de add-ons.

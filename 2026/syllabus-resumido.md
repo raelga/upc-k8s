@@ -40,7 +40,7 @@ La sesión 1 incluye, dentro de sus 3h de M1 y con docencia compartida, una pres
 
 **Primeras sesiones:** El 05/11 se practica Terraform y EC2 en AWS Academy. El 10/11 se sigue la [evolución de WordPress](https://github.com/raelga/kubernetes-talks/tree/main/course/infra/labs/aws/02-wordpress); el 12/11 se completa su cierre con Auto Scaling, AMI y S3 junto a fundamentos de contenedores. La sesión 5 aborda imágenes y contenedores; la 6 conecta ECR y Compose con kind.
 
-La sesión 8 abordó probes, ReplicaSets y almacenamiento. En la sesión 9 se retoma la persistencia y quedan programados Deployments, ConfigMaps, Secrets, Jobs y CronJobs.
+La sesión 8 abordó probes, ReplicaSets y almacenamiento. La sesión 9 se centra en aplicaciones: Deployments, DaemonSets, StatefulSets, Jobs, CronJobs, ConfigMaps y Secrets; se retoma la persistencia en el contexto de aplicaciones con estado.
 
 ## Costes y control del consumo cloud
 
@@ -75,7 +75,7 @@ Las horas compartidas no se suman de nuevo al total. La docencia corresponde al 
 | 6 | M3 | De contenedores a Kubernetes | Rael Garcia |
 | 7 | M3 | Fundamentos de Kubernetes | Rael Garcia |
 | 8 | M3 | Aplicaciones y configuración en Kubernetes | Rael Garcia |
-| 9 | M3 | Persistencia en Kubernetes | Rael Garcia |
+| 9 | M3 | Aplicaciones en Kubernetes | Rael Garcia |
 | 10 | M3 | EKS y networking en Kubernetes | Rael Garcia |
 | 11 | M4 | Construcción y seguridad de un clúster Kubernetes | Rael Garcia |
 | 12 | M4 | Kubernetes gestionado: AKS y GKE | Rael Garcia |

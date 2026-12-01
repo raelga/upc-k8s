@@ -30,7 +30,7 @@ La distribución de M1 es: sesión 1, 3h; sesión 2, 1h de Python e IA; sesión 
 - [06 · De contenedores a Kubernetes](#sesion-06) — M3
 - [07 · Fundamentos de Kubernetes](#sesion-07) — M3
 - [08 · Aplicaciones y configuración en Kubernetes](#sesion-08) — M3
-- [09 · Persistencia en Kubernetes](#sesion-09) — M3
+- [09 · Aplicaciones en Kubernetes](#sesion-09) — M3
 - [10 · EKS y networking en Kubernetes](#sesion-10) — M3
 - [11 · Construcción y seguridad de un clúster Kubernetes](#sesion-11) — M4
 - [12 · Kubernetes gestionado: AKS y GKE](#sesion-12) — M4
@@ -168,20 +168,20 @@ La distribución de M1 es: sesión 1, 3h; sesión 2, 1h de Python e IA; sesión 
 | Apartado | Contenido |
 |---|---|
 | **Contenido abordado** | Probes, ReplicaSets y almacenamiento. |
-| **Continuación** | Deployments, ConfigMaps, Secrets, Jobs y CronJobs quedan programados para la sesión 9. |
-| **Contenido complementario** | Selectores y adopción de Pods, rolling update manual con ReplicaSets, StatefulSet, DaemonSet, scheduling y estrategias de despliegue. |
+| **Continuación** | Deployments, DaemonSets, StatefulSets, ConfigMaps, Secrets, Jobs y CronJobs quedan programados para la sesión 9. |
+| **Contenido complementario** | Selectores y adopción de Pods, rolling update manual con ReplicaSets, scheduling y estrategias de despliegue. |
 
 <a id="sesion-09"></a>
 
-### 09 · Persistencia en Kubernetes
+### 09 · Aplicaciones en Kubernetes
 
 **M3 · Rael Garcia · 3 horas · Concentración 🟡 Media**
 
 | Apartado | Contenido |
 |---|---|
-| **Cobertura requerida** | Deployments, ConfigMaps y Secrets; Jobs y CronJobs, al menos mediante demostración docente. Retomar persistencia: volúmenes, PV/PVC, StorageClass, aprovisionamiento dinámico, CSI, StatefulSet y afinidad de almacenamiento. |
-| **Resultado de aprendizaje** | Gestionar aplicaciones y su configuración, mantener datos y comprender workloads con estado. |
-| **Actividad práctica** | Actualizar una aplicación con Deployment y configurar ConfigMaps y Secrets; practicar Jobs y CronJobs de forma guiada si queda tiempo o demostrarlos. Añadir persistencia, recrear un Pod y verificar datos. |
+| **Cobertura requerida** | Deployments, DaemonSets y StatefulSets; Jobs y CronJobs; ConfigMaps y Secrets. Retomar en contexto de aplicaciones con estado los volúmenes, PV/PVC, StorageClass, aprovisionamiento dinámico, CSI y afinidad relevante para almacenamiento. |
+| **Resultado de aprendizaje** | Gestionar aplicaciones y su configuración con distintos controladores, comprendiendo la persistencia necesaria para workloads con estado. |
+| **Actividad práctica** | Actualizar una aplicación con Deployment y configurar ConfigMaps y Secrets; abordar DaemonSets, StatefulSets, Jobs y CronJobs mediante práctica guiada o demostración docente. Retomar persistencia en una aplicación con estado, recrear un Pod y verificar datos. |
 | **Requisitos de preparación** | Clúster, kubectl, imagen y manifiestos preparados; StorageClass y driver CSI disponibles y ejemplo con datos persistentes. |
 | **Contenido complementario** | Actualización en vivo de ConfigMap, práctica adicional de Jobs y CronJobs, snapshots/cloning y afinidad avanzada. |
 

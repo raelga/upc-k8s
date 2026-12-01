@@ -8,7 +8,7 @@ Rael Garcia",verde,"DevOps, SRE y Platform Engineering; SLI/SLO/SLA e introducci
 6,2026-11-19,18:00–21:00,Europe/Madrid,M3,De contenedores a Kubernetes,,Rael Garcia,amarillo,,
 7,2026-11-24,18:00–21:00,Europe/Madrid,M3,Fundamentos de Kubernetes,,Rael Garcia,amarillo,,
 8,2026-11-26,18:00–21:00,Europe/Madrid,M3,"Pods, ReplicaSets y almacenamiento","Preparación del entorno, probes, ReplicaSets y almacenamiento",Rael Garcia,amarillo,,
-9,2026-12-01,18:00–21:00,Europe/Madrid,M3,Persistencia en Kubernetes: almacenamiento y aplicaciones con estado,"Deployments, ConfigMaps, Secrets, Jobs/CronJobs y persistencia: volúmenes, PV/PVC y StatefulSet",Rael Garcia,amarillo,,
+9,2026-12-01,18:00–21:00,Europe/Madrid,M3,Aplicaciones en Kubernetes,"Deployments, DaemonSets, StatefulSets, Jobs/CronJobs, ConfigMaps y Secrets; persistencia en contexto",Rael Garcia,amarillo,,
 10,2026-12-03,18:00–21:00,Europe/Madrid,M3,EKS y networking en Kubernetes: comunicación y exposición de servicios,,Rael Garcia,amarillo,,
 11,2026-12-10,18:00–21:00,Europe/Madrid,M4,Construcción de un clúster Kubernetes y RBAC,,Rael Garcia,amarillo,,
 12,2026-12-15,18:00–21:00,Europe/Madrid,M4,Kubernetes gestionado en Azure y GCP: AKS y GKE,,Rael Garcia,amarillo,,

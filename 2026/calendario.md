@@ -18,14 +18,14 @@
 | Jue 12/11 | 4 | Fundamentos de contenedores <br><sub>Cierre excepcional de AWS y fundamentos de contenedores.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |
 | Mar 17/11 | 5 | Imágenes y contenedores <br><sub>Docker gestiona namespaces y cgroups; 1h M1 Python/IA pendiente de confirmar.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |
 | Jue 19/11 | 6 | De contenedores a Kubernetes <br><sub>Orquestación y arquitectura; termina con kind.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |
-| Mar 24/11 | 7 | Fundamentos de Kubernetes <br><sub>Namespaces, labels, annotations, Pods, límites de recursos e introducción a probes.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |
-| Jue 26/11 | 8 | Pods, ReplicaSets y almacenamiento <br><sub>Preparación del entorno, probes, ReplicaSets y almacenamiento.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |
+| Mar 24/11 | 7 | Fundamentos de Kubernetes <br><sub>Namespaces, labels, annotations, Pods y límites de recursos.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |
+| Jue 26/11 | 8 | Pods, ReplicaSets y almacenamiento <br><sub>Probes, ReplicaSets y almacenamiento.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |
 
 ## Diciembre 2026
 
 | Fecha | Nº | Sesión | Docente |
 |---|---:|---|---|
-| Mar 01/12 | 9 | Persistencia en Kubernetes: almacenamiento y aplicaciones con estado <br><sub>Deployments, ConfigMaps, Secrets, Jobs/CronJobs y persistencia: volúmenes, PV/PVC y StatefulSet.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |
+| Mar 01/12 | 9 | Aplicaciones en Kubernetes <br><sub>Deployments, DaemonSets, StatefulSets, Jobs/CronJobs, ConfigMaps y Secrets; persistencia en contexto.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |
 | Jue 03/12 | 10 | EKS y networking en Kubernetes: comunicación y exposición de servicios | [Rael Garcia](https://www.linkedin.com/in/rael/) |
 | Jue 10/12 | 11 | Construcción de un clúster Kubernetes y RBAC <br><sub>Construcción del clúster, autenticación, RBAC y OIDC.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |
 | Mar 15/12 | 12 | Kubernetes gestionado en Azure y GCP: AKS y GKE <br><sub>Demostraciones preparadas AKS y GKE; 15–20 min de costes por proveedor.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |

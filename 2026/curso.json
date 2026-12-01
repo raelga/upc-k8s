@@ -178,26 +178,25 @@
         "Almacenamiento"
       ],
       "lab": "Explorar Pods, probes, ReplicaSets y almacenamiento.",
-      "extras": "Opcionales: selectores y adopción de Pods, rolling update manual con ReplicaSets, DaemonSet y scheduling avanzado",
+      "extras": "Opcionales: selectores y adopción de Pods, rolling update manual con ReplicaSets y scheduling avanzado",
       "date": "2026-11-26",
       "transversal_contents": []
     },
     {
       "number": 9,
       "module": "M3",
-      "title": "Persistencia en Kubernetes: almacenamiento y aplicaciones con estado",
+      "title": "Aplicaciones en Kubernetes",
       "teacher": "Rael Garcia",
       "load": "amarillo",
-      "objective": "Gestionar workloads y configuración, mantener datos y comprender aplicaciones con estado.",
+      "objective": "Gestionar aplicaciones en Kubernetes con sus controladores y configuración, comprendiendo la persistencia necesaria para workloads con estado.",
       "contents": [
         "Deployments y actualización de aplicaciones",
-        "ConfigMaps y Secrets",
+        "DaemonSets y StatefulSets",
         "Jobs y CronJobs",
-        "Volúmenes, PV/PVC, StorageClass y aprovisionamiento dinámico",
-        "CSI y StatefulSet",
-        "Afinidad y restricciones de ubicación relevantes para almacenamiento"
+        "ConfigMaps y Secrets",
+        "Persistencia en contexto: volúmenes, PV/PVC, StorageClass, aprovisionamiento dinámico, CSI y afinidad relevante para almacenamiento"
       ],
-      "lab": "Actualizar una aplicación con Deployment, configurar ConfigMaps y Secrets, y abordar Jobs y CronJobs mediante práctica guiada o demostración docente; añadir persistencia, recrear un Pod y verificar datos y comportamiento.",
+      "lab": "Actualizar una aplicación con Deployment y configurar ConfigMaps y Secrets; abordar DaemonSets, StatefulSets, Jobs y CronJobs mediante práctica guiada o demostración docente. Retomar la persistencia en el contexto de una aplicación con estado, recrear un Pod y verificar los datos.",
       "extras": "Actualización en vivo de ConfigMap, estrategias de despliegue, snapshots/cloning y afinidad avanzados",
       "date": "2026-12-01",
       "transversal_contents": []
