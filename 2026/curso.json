@@ -269,10 +269,9 @@
         "Instancia con Terraform, Docker y binarios de Kubernetes",
         "etcd, kube-apiserver, kubectl y creación de objetos a través de la API",
         "kube-controller-manager, kube-scheduler, kubelet y kube-proxy",
-        "Service, endpoints y rollout de una aplicación",
         "kubeconfig y certificados; RBAC y OIDC como ampliación"
       ],
-      "lab": "Seguir 06-from-scratch: arrancar etcd y el API server, crear objetos, incorporar controller-manager, scheduler, kubelet y kube-proxy, exponer un Service y ejecutar un rollout.",
+      "lab": "Seguir 06-from-scratch: arrancar etcd y el API server, crear objetos e incorporar controller-manager, scheduler, kubelet y kube-proxy.",
       "extras": "Alta disponibilidad, TLS bootstrapping, RBAC/OIDC y recuperación avanzada",
       "date": "2026-12-17",
       "transversal_contents": []

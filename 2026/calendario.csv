@@ -12,7 +12,7 @@ Rael Garcia",verde,"DevOps, SRE y Platform Engineering; SLI/SLO/SLA e introducci
 10,2026-12-03,18:00–21:00,Europe/Madrid,M3,"GKE con Terraform: clúster, node pools y workloads","GKE zonal, node pool adicional, StatefulSets, DaemonSets, Jobs y costes",Rael Garcia,amarillo,,
 11,2026-12-10,18:00–21:00,Europe/Madrid,M4,"EKS y networking en Kubernetes: servicios, DNS, Ingress y afinidad","CNI, kube-proxy, CoreDNS, tipos de Service, Ingress y scheduling",Rael Garcia,amarillo,,
 12,2026-12-15,18:00–21:00,Europe/Madrid,M4,"Networking avanzado y application bundles: Gateway API, Helm y Kustomize","Ingress y Gateway con Traefik, GKE y EKS; app bundles y estrategias de despliegue",Rael Garcia,amarillo,,
-13,2026-12-17,18:00–21:00,Europe/Madrid,M4,Kubernetes desde cero: construcción del clúster componente a componente,"etcd, API server, controller-manager, scheduler, kubelet y kube-proxy; Service y rollout",Rael Garcia,amarillo,,
+13,2026-12-17,18:00–21:00,Europe/Madrid,M4,Kubernetes desde cero: construcción del clúster componente a componente,"etcd, API server, controller-manager, scheduler, kubelet y kube-proxy",Rael Garcia,amarillo,,
 14,2027-01-12,18:00–21:00,Europe/Madrid,M6,Desarrollo de operators: Go y Kubebuilder/Operator SDK,,Rael Garcia,amarillo,Go aplicado y lectura/modificación del controlador,1.5
 15,2027-01-14,18:00–21:00,Europe/Madrid,M4,"Infraestructura declarativa: DNS, certificados y recursos cloud",,Rael Garcia,verde,,
 16,2027-01-19,18:00–21:00,Europe/Madrid,M4,Gestión de secretos externos: Vault y External Secrets Operator,,Rael Garcia,amarillo,,

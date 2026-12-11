@@ -240,9 +240,9 @@ M3 abarca las sesiones 4–10 y suma 7 sesiones · 21h · 2 ECTS.
 
 **Objetivo:** Comprender cómo se ensamblan los componentes de Kubernetes arrancándolos manualmente.
 
-**Contenido principal:** Instancia con Terraform, Docker y binarios de Kubernetes; etcd, kube-apiserver, kubectl y creación de objetos a través de la API; kube-controller-manager, kube-scheduler, kubelet y kube-proxy; Service, endpoints y rollout de una aplicación; kubeconfig y certificados, con RBAC y OIDC como ampliación.
+**Contenido principal:** Instancia con Terraform, Docker y binarios de Kubernetes; etcd, kube-apiserver, kubectl y creación de objetos a través de la API; kube-controller-manager, kube-scheduler, kubelet y kube-proxy; kubeconfig y certificados, con RBAC y OIDC como ampliación.
 
-**Práctica / evidencia:** Seguir `06-from-scratch`: arrancar etcd y el API server, crear objetos, incorporar controller-manager, scheduler, kubelet y kube-proxy, exponer un Service y ejecutar un rollout.
+**Práctica / evidencia:** Seguir `06-from-scratch`: arrancar etcd y el API server, crear objetos, incorporar controller-manager, scheduler, kubelet y kube-proxy.
 
 **Ampliación:** Alta disponibilidad, TLS bootstrapping, RBAC/OIDC y recuperación avanzada.
 
