@@ -210,7 +210,7 @@ M3 abarca las sesiones 4–10 y suma 7 sesiones · 21h · 2 ECTS.
 
 5 sesiones · 15h · 2 ECTS.
 
-### Sesión 11 · Networking en Kubernetes: servicios, DNS, Ingress y afinidad
+### Sesión 11 · EKS y networking en Kubernetes: servicios, DNS, Ingress y afinidad
 
 **Fecha:** 10/12/2026 · 18:00–21:00 · **Docente:** Rael Garcia.
 
@@ -220,7 +220,7 @@ M3 abarca las sesiones 4–10 y suma 7 sesiones · 21h · 2 ECTS.
 
 **Práctica / evidencia:** Desplegar EKS con Terraform; comprobar DNS y aislamiento por namespaces con la API de gatos; exponer con Services e Ingress; repartir réplicas con afinidad y antiafinidad y comprobar la resistencia a la caída de un nodo o de una zona.
 
-**Ampliación:** Taints y tolerations (inicio de la sesión 12), NetworkPolicy, CNI alternativos y Gateway API.
+**Ampliación:** NetworkPolicy, CNI alternativos y Gateway API.
 
 ### Sesión 12 · AKS y acceso seguro: autenticación, RBAC y OIDC
 
@@ -597,7 +597,7 @@ Material complementario para profundizar mediante trabajo autónomo o formación
 - **Sesión 7 · Aplicaciones en Kubernetes: workloads, configuración y recursos:** Catálogo exhaustivo de controladores y límites de recursos.
 - **Sesión 9 · Aplicaciones y almacenamiento en Kubernetes:** Snapshots/cloning avanzados y comparación exhaustiva de drivers de almacenamiento.
 - **Sesión 10 · GKE con Terraform:** GKE Standard/Autopilot, identidad de workloads avanzada y comparación con EKS/kOps.
-- **Sesión 11 · Networking en Kubernetes:** NetworkPolicy, CNI alternativos, Gateway API y rutas avanzadas; el service mesh se desarrolla con Traefik/Istio.
+- **Sesión 11 · EKS y networking en Kubernetes:** NetworkPolicy, CNI alternativos, Gateway API y rutas avanzadas; el service mesh se desarrolla con Traefik/Istio.
 - **Sesión 12 · AKS y acceso seguro:** AKS avanzado, OIDC avanzado y comparación AKS/GKE/EKS.
 - **Sesión 13 · Configuración y empaquetado de aplicaciones: Kustomize y Helm:** Creación de charts complejos desde cero y catálogo de plugins.
 - **Sesión 14 · Desarrollo de operators: Go y Kubebuilder/Operator SDK:** Curso Go, Cobra/Viper, concurrencia avanzada y operator desarrollado desde cero.

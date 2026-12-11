@@ -223,7 +223,7 @@
     {
       "number": 11,
       "module": "M4",
-      "title": "Networking en Kubernetes: servicios, DNS, Ingress y afinidad",
+      "title": "EKS y networking en Kubernetes: servicios, DNS, Ingress y afinidad",
       "teacher": "Rael Garcia",
       "load": "amarillo",
       "objective": "Seguir el tráfico Pod→Pod, Service e Ingress y controlar dónde se programa cada Pod.",
@@ -235,7 +235,7 @@
         "Scheduling: nodeSelector, afinidad requerida y preferida, afinidad/antiafinidad entre Pods y topologyKey por nodo y zona"
       ],
       "lab": "Desplegar EKS con Terraform; comprobar DNS y aislamiento por namespaces con la API de gatos; exponer con Services e Ingress; repartir réplicas con afinidad y antiafinidad y comprobar la resistencia a la caída de un nodo.",
-      "extras": "Taints y tolerations (inicio de la sesión 12), NetworkPolicy, CNI alternativos y Gateway API",
+      "extras": "NetworkPolicy, CNI alternativos y Gateway API",
       "date": "2026-12-10",
       "transversal_contents": []
     },

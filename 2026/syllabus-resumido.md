@@ -77,7 +77,7 @@ Las horas compartidas no se suman de nuevo al total. La docencia corresponde al 
 | 8 | M3 | Aplicaciones y configuración en Kubernetes | Rael Garcia |
 | 9 | M3 | Aplicaciones y almacenamiento en Kubernetes | Rael Garcia |
 | 10 | M3 | GKE con Terraform: clúster, node pools y workloads | Rael Garcia |
-| 11 | M4 | Networking en Kubernetes: servicios, DNS, Ingress y afinidad | Rael Garcia |
+| 11 | M4 | EKS y networking en Kubernetes: servicios, DNS, Ingress y afinidad | Rael Garcia |
 | 12 | M4 | AKS y acceso seguro: autenticación, RBAC y OIDC | Rael Garcia |
 | 13 | M4 | Configuración y empaquetado de aplicaciones: Kustomize y Helm | Rael Garcia |
 | 14 | M6 + M1 | Desarrollo de operators: Go y Kubebuilder/Operator SDK | Rael Garcia |

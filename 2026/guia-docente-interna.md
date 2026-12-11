@@ -32,7 +32,7 @@ La distribución de M1 es: sesión 1, 3h; sesión 2, 1h de Python e IA; sesión 
 - [08 · Aplicaciones y configuración en Kubernetes](#sesion-08) — M3
 - [09 · Aplicaciones y almacenamiento en Kubernetes](#sesion-09) — M3
 - [10 · GKE con Terraform: clúster, node pools y workloads](#sesion-10) — M3
-- [11 · Networking en Kubernetes: servicios, DNS, Ingress y afinidad](#sesion-11) — M4
+- [11 · EKS y networking en Kubernetes: servicios, DNS, Ingress y afinidad](#sesion-11) — M4
 - [12 · AKS y acceso seguro: autenticación, RBAC y OIDC](#sesion-12) — M4
 - [13 · Configuración y empaquetado de aplicaciones: Kustomize y Helm](#sesion-13) — M4
 - [14 · Desarrollo de operators: Go y Kubebuilder/Operator SDK](#sesion-14) — M6
@@ -201,7 +201,7 @@ La distribución de M1 es: sesión 1, 3h; sesión 2, 1h de Python e IA; sesión 
 
 <a id="sesion-11"></a>
 
-### 11 · Networking en Kubernetes: servicios, DNS, Ingress y afinidad
+### 11 · EKS y networking en Kubernetes: servicios, DNS, Ingress y afinidad
 
 **M4 · Rael Garcia · 3 horas · Concentración 🟡 Media**
 
@@ -211,7 +211,7 @@ La distribución de M1 es: sesión 1, 3h; sesión 2, 1h de Python e IA; sesión 
 | **Resultado de aprendizaje** | Seguir el tráfico Pod→Pod, Service e Ingress y controlar dónde se programa cada Pod. |
 | **Actividad práctica** | Desplegar EKS con Terraform; comprobar DNS y aislamiento por namespaces; exponer con Services e Ingress; repartir réplicas con afinidad y comprobar la resistencia a la caída de un nodo o zona. |
 | **Requisitos de preparación** | Permisos y cuotas Academy, Terraform, clúster de respaldo, CNI y controlador de entrada; verificar costes y limpieza. |
-| **Contenido complementario** | Taints y tolerations (inicio de la sesión 12), NetworkPolicy, CNI alternativos y Gateway API. |
+| **Contenido complementario** | NetworkPolicy, CNI alternativos y Gateway API. |
 
 <a id="sesion-12"></a>
 

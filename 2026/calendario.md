@@ -27,7 +27,7 @@
 |---|---:|---|---|
 | Mar 01/12 | 9 | Aplicaciones y almacenamiento en Kubernetes <br><sub>kOps, ConfigMaps y Secrets, Deployments, StatefulSets, Jobs/CronJobs y persistencia.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |
 | Jue 03/12 | 10 | GKE con Terraform: clúster, node pools y workloads <br><sub>GKE zonal, node pool adicional, StatefulSets, DaemonSets, Jobs y costes.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |
-| Jue 10/12 | 11 | Networking en Kubernetes: servicios, DNS, Ingress y afinidad <br><sub>CNI, kube-proxy, CoreDNS, tipos de Service, Ingress y scheduling; taints y tolerations al inicio de la siguiente sesión.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |
+| Jue 10/12 | 11 | EKS y networking en Kubernetes: servicios, DNS, Ingress y afinidad <br><sub>CNI, kube-proxy, CoreDNS, tipos de Service, Ingress y scheduling.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |
 | Mar 15/12 | 12 | AKS y acceso seguro: autenticación, RBAC y OIDC <br><sub>AKS, identidad, autorización y cierre de scheduling con taints/tolerations; 15–20 min de Azure Cost Management.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |
 | Jue 17/12 | 13 | Configuración y empaquetado de aplicaciones: Kustomize y Helm | [Rael Garcia](https://www.linkedin.com/in/rael/) |
 
