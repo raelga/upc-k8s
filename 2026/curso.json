@@ -185,18 +185,18 @@
     {
       "number": 9,
       "module": "M3",
-      "title": "Aplicaciones en Kubernetes",
+      "title": "Aplicaciones y almacenamiento en Kubernetes",
       "teacher": "Rael Garcia",
       "load": "amarillo",
       "objective": "Gestionar aplicaciones en Kubernetes con sus controladores y configuración, comprendiendo la persistencia necesaria para workloads con estado.",
       "contents": [
-        "Deployments y actualización de aplicaciones",
-        "DaemonSets y StatefulSets",
+        "kOps: creación del clúster y grupos de nodos",
+        "Deployments, DaemonSets y StatefulSets",
         "Jobs y CronJobs",
         "ConfigMaps y Secrets",
-        "Persistencia en contexto: volúmenes, PV/PVC, StorageClass, aprovisionamiento dinámico, CSI y afinidad relevante para almacenamiento"
+        "Persistencia: volúmenes, PV/PVC, StorageClass, aprovisionamiento dinámico y CSI"
       ],
-      "lab": "Actualizar una aplicación con Deployment y configurar ConfigMaps y Secrets; abordar DaemonSets, StatefulSets, Jobs y CronJobs mediante práctica guiada o demostración docente. Retomar la persistencia en el contexto de una aplicación con estado, recrear un Pod y verificar los datos.",
+      "lab": "Desplegar el clúster con kOps; actualizar una aplicación con Deployment y ConfigMaps/Secrets; practicar StatefulSets, Jobs y CronJobs y comprobar la persistencia de una aplicación con estado.",
       "extras": "Actualización en vivo de ConfigMap, estrategias de despliegue, snapshots/cloning y afinidad avanzados",
       "date": "2026-12-01",
       "transversal_contents": []
@@ -204,55 +204,57 @@
     {
       "number": 10,
       "module": "M3",
-      "title": "EKS y networking en Kubernetes: comunicación y exposición de servicios",
+      "title": "GKE con Terraform: clúster, node pools y workloads",
       "teacher": "Rael Garcia",
       "load": "amarillo",
-      "objective": "Seguir tráfico entre Pods, descubrir servicios y exponer la aplicación.",
+      "objective": "Desplegar y operar GKE con Terraform, comparando node pools y workloads con EKS y kOps.",
       "contents": [
-        "EKS con Terraform y costes de control plane, nodos, balanceadores, discos y tráfico",
-        "CNI en Pod→Pod, Services y CoreDNS",
-        "Gateway API, Ingress y NetworkPolicy"
+        "GKE zonal con Terraform: VPC, subred, control plane gestionado y kubeconfig",
+        "Node pools, autoescalado y creación de un pool adicional con etiquetas",
+        "Cuentas de servicio e identidad de workloads",
+        "StatefulSets, DaemonSets, Jobs/CronJobs y almacenamiento persistente en GKE",
+        "Costes de control plane, nodos, discos, balanceadores y tráfico; revisión de GCP Cloud Billing"
       ],
-      "lab": "Desplegar EKS con Terraform y exponer la aplicación; explicar y probar conectividad y políticas, con clúster preparado como respaldo.",
-      "extras": "Comparación de múltiples CNI y networking avanzado",
+      "lab": "Crear el clúster y un pool adicional con Terraform; desplegar StatefulSets, DaemonSets y Jobs; comprobar volúmenes y nodos, revisar costes y destruir la infraestructura.",
+      "extras": "GKE Standard frente a Autopilot, identidad de workloads avanzada y comparación con EKS/kOps",
       "date": "2026-12-03",
       "transversal_contents": []
     },
     {
       "number": 11,
       "module": "M4",
-      "title": "Construcción de un clúster Kubernetes y RBAC",
+      "title": "Networking en Kubernetes: servicios, DNS, Ingress y afinidad",
       "teacher": "Rael Garcia",
       "load": "amarillo",
-      "objective": "Comprender cómo se ensamblan y autentican los componentes y cómo se autorizan las peticiones.",
+      "objective": "Seguir el tráfico Pod→Pod, Service e Ingress y controlar dónde se programa cada Pod.",
       "contents": [
-        "PKI, etcd, API server, scheduler y controller-manager",
-        "kubelet, runtime, kube-proxy y unión de nodos con TLS bootstrapping",
-        "kubeconfig, certificados, tokens y ServiceAccounts",
-        "Autenticación, autorización, Role/RoleBinding, OIDC y admisión conceptual"
+        "CNI, kube-proxy y red plana de Pods",
+        "CoreDNS, namespaces, nombres cortos, FQDN y search domains",
+        "Services ClusterIP, NodePort, LoadBalancer y ExternalName; endpoints y EndpointSlices",
+        "Ingress en capa 7 con ingress-nginx y anotaciones de ALB",
+        "Scheduling: nodeSelector, afinidad requerida y preferida, afinidad/antiafinidad entre Pods y topologyKey por nodo y zona"
       ],
-      "lab": "Arrancar un clúster reducido con material preparado, unir un nodo y comprobar operaciones permitidas y denegadas.",
-      "extras": "OIDC avanzado, Kubernetes the hard way completo, HA y recuperación avanzada",
+      "lab": "Desplegar EKS con Terraform; comprobar DNS y aislamiento por namespaces con la API de gatos; exponer con Services e Ingress; repartir réplicas con afinidad y antiafinidad y comprobar la resistencia a la caída de un nodo.",
+      "extras": "Taints y tolerations (inicio de la sesión 12), NetworkPolicy, CNI alternativos y Gateway API",
       "date": "2026-12-10",
       "transversal_contents": []
     },
     {
       "number": 12,
       "module": "M4",
-      "title": "Kubernetes gestionado en Azure y GCP: AKS y GKE",
+      "title": "AKS y acceso seguro: autenticación, RBAC y OIDC",
       "teacher": "Rael Garcia",
       "load": "amarillo",
-      "objective": "Comparar AKS y GKE con EKS mediante demostraciones preparadas.",
+      "objective": "Desplegar AKS y distinguir autenticación de autorización, cerrando el bloque de scheduling.",
       "contents": [
-        "Azure: identidad, redes, cómputo, almacenamiento, registros y AKS",
-        "GCP: identidad, redes, cómputo, almacenamiento, registros y GKE Standard y Autopilot",
-        "Control plane, identidad de workloads, networking, nodos, actualizaciones y responsabilidad operativa",
-        "Azure Cost Management: 15–20 minutos para consultas, filtros, presupuestos, alertas y limpieza",
-        "GCP Cloud Billing: 15–20 minutos para consultas, filtros, presupuestos, alertas y limpieza",
-        "Costes de control plane, nodos, balanceadores, discos y tráfico; la facturación puede retrasarse y los presupuestos no detienen el gasto"
+        "AKS con Terraform: identidad, redes, cómputo, almacenamiento y registros",
+        "Autenticación con Entra ID, kubeconfig, ServiceAccounts y Workload Identity",
+        "Autorización: Role/RoleBinding, ClusterRole/ClusterRoleBinding, OIDC y admisión conceptual",
+        "Cierre de scheduling: taints y tolerations",
+        "Azure Cost Management: 15–20 minutos para consultas, filtros, presupuestos, alertas y limpieza; control plane, nodos, balanceadores, discos y tráfico"
       ],
-      "lab": "Demostraciones preparadas de AKS y GKE en cuentas docentes, sin despliegues obligatorios del alumnado; comparar con EKS, revisar costes y comprobar limpieza.",
-      "extras": "Instalación independiente y operación avanzada de AKS y GKE; comparación opcional con kOps",
+      "lab": "Crear AKS, autenticarse, comprobar operaciones permitidas y denegadas con RBAC, aplicar taints y tolerations, identificar recursos facturables y comprobar la limpieza.",
+      "extras": "AKS avanzado, OIDC avanzado y comparación AKS/GKE/EKS",
       "date": "2026-12-15",
       "transversal_contents": []
     },

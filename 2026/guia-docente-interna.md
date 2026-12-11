@@ -30,10 +30,10 @@ La distribución de M1 es: sesión 1, 3h; sesión 2, 1h de Python e IA; sesión 
 - [06 · De contenedores a Kubernetes](#sesion-06) — M3
 - [07 · Fundamentos de Kubernetes](#sesion-07) — M3
 - [08 · Aplicaciones y configuración en Kubernetes](#sesion-08) — M3
-- [09 · Aplicaciones en Kubernetes](#sesion-09) — M3
-- [10 · EKS y networking en Kubernetes](#sesion-10) — M3
-- [11 · Construcción y seguridad de un clúster Kubernetes](#sesion-11) — M4
-- [12 · Kubernetes gestionado: AKS y GKE](#sesion-12) — M4
+- [09 · Aplicaciones y almacenamiento en Kubernetes](#sesion-09) — M3
+- [10 · GKE con Terraform: clúster, node pools y workloads](#sesion-10) — M3
+- [11 · Networking en Kubernetes: servicios, DNS, Ingress y afinidad](#sesion-11) — M4
+- [12 · AKS y acceso seguro: autenticación, RBAC y OIDC](#sesion-12) — M4
 - [13 · Configuración y empaquetado de aplicaciones: Kustomize y Helm](#sesion-13) — M4
 - [14 · Desarrollo de operators: Go y Kubebuilder/Operator SDK](#sesion-14) — M6
 - [15 · Infraestructura declarativa: DNS, certificados y recursos cloud](#sesion-15) — M4
@@ -173,59 +173,59 @@ La distribución de M1 es: sesión 1, 3h; sesión 2, 1h de Python e IA; sesión 
 
 <a id="sesion-09"></a>
 
-### 09 · Aplicaciones en Kubernetes
+### 09 · Aplicaciones y almacenamiento en Kubernetes
 
 **M3 · Rael Garcia · 3 horas · Concentración 🟡 Media**
 
 | Apartado | Contenido |
 |---|---|
-| **Cobertura requerida** | Deployments, DaemonSets y StatefulSets; Jobs y CronJobs; ConfigMaps y Secrets. Retomar en contexto de aplicaciones con estado los volúmenes, PV/PVC, StorageClass, aprovisionamiento dinámico, CSI y afinidad relevante para almacenamiento. |
+| **Cobertura requerida** | kOps y grupos de nodos; Deployments, DaemonSets y StatefulSets; Jobs y CronJobs; ConfigMaps y Secrets. Retomar en contexto de aplicaciones con estado los volúmenes, PV/PVC, StorageClass, aprovisionamiento dinámico, CSI y afinidad relevante para almacenamiento. |
 | **Resultado de aprendizaje** | Gestionar aplicaciones y su configuración con distintos controladores, comprendiendo la persistencia necesaria para workloads con estado. |
-| **Actividad práctica** | Actualizar una aplicación con Deployment y configurar ConfigMaps y Secrets; abordar DaemonSets, StatefulSets, Jobs y CronJobs mediante práctica guiada o demostración docente. Retomar persistencia en una aplicación con estado, recrear un Pod y verificar datos. |
+| **Actividad práctica** | Desplegar el clúster con kOps y actualizar una aplicación con Deployment y ConfigMaps y Secrets; abordar DaemonSets, StatefulSets, Jobs y CronJobs mediante práctica guiada o demostración docente. Retomar persistencia en una aplicación con estado, recrear un Pod y verificar datos. |
 | **Requisitos de preparación** | Clúster, kubectl, imagen y manifiestos preparados; StorageClass y driver CSI disponibles y ejemplo con datos persistentes. |
-| **Contenido complementario** | Actualización en vivo de ConfigMap, práctica adicional de Jobs y CronJobs, snapshots/cloning y afinidad avanzada. |
+| **Contenido complementario** | Actualización en vivo de ConfigMap, práctica adicional de Jobs y CronJobs, snapshots/cloning y comparación de drivers de almacenamiento. |
 
 <a id="sesion-10"></a>
 
-### 10 · EKS y networking en Kubernetes
+### 10 · GKE con Terraform: clúster, node pools y workloads
 
 **M3 · Rael Garcia · 3 horas · Concentración 🟡 Media**
 
 | Apartado | Contenido |
 |---|---|
-| **Cobertura requerida** | EKS, CNI, Services, CoreDNS, Ingress, Gateway API y NetworkPolicy. |
-| **Resultado de aprendizaje** | Seguir tráfico entre Pods y exponer la aplicación. |
-| **Actividad práctica** | Desplegar EKS con Terraform, exponer la aplicación y aplicar políticas de red; disponer de clúster de respaldo. |
-| **Requisitos de preparación** | Permisos y cuotas Academy, Terraform, clúster de respaldo, CNI y controlador de entrada; verificar costes y limpieza. |
-| **Contenido complementario** | Comparación de CNI y rutas avanzadas. |
+| **Cobertura requerida** | GKE zonal con Terraform: VPC, subred, control plane gestionado y kubeconfig; node pools, autoescalado y pool adicional con etiquetas; cuentas de servicio e identidad de workloads; StatefulSets, DaemonSets, Jobs/CronJobs y almacenamiento persistente; costes de control plane, nodos, discos, balanceadores y tráfico con revisión de GCP Cloud Billing. |
+| **Resultado de aprendizaje** | Desplegar y operar GKE con Terraform y comparar node pools y workloads con EKS y kOps. |
+| **Actividad práctica** | Crear el clúster y un pool adicional con Terraform; desplegar StatefulSets, DaemonSets y Jobs; comprobar volúmenes y nodos, revisar costes y destruir la infraestructura. |
+| **Requisitos de preparación** | Proyecto GCP con facturación y APIs habilitadas, Terraform, gcloud/kubectl y cuotas suficientes; revisar costes y limpieza. |
+| **Contenido complementario** | GKE Standard/Autopilot, identidad de workloads avanzada y comparación con EKS/kOps. |
 
 <a id="sesion-11"></a>
 
-### 11 · Construcción y seguridad de un clúster Kubernetes
+### 11 · Networking en Kubernetes: servicios, DNS, Ingress y afinidad
 
 **M4 · Rael Garcia · 3 horas · Concentración 🟡 Media**
 
 | Apartado | Contenido |
 |---|---|
-| **Cobertura requerida** | Construcción componente a componente: PKI, etcd, API, scheduler, controller-manager, kubelet, runtime, kube-proxy, unión y TLS bootstrapping; kubeconfig, certificados, tokens, ServiceAccounts, RBAC, OIDC y admisión. |
-| **Resultado de aprendizaje** | Comprender el ensamblaje y distinguir autenticación de autorización. |
-| **Actividad práctica** | Arrancar un clúster reducido con material preparado, unir un nodo, ejecutar un Pod y comprobar operaciones permitidas y denegadas. |
-| **Requisitos de preparación** | Máquinas, certificados, guion y ejemplos RBAC preparados. |
-| **Contenido complementario** | Montaje completo sin ayudas, HA, recuperación e integración OIDC avanzada. |
+| **Cobertura requerida** | CNI, kube-proxy y red plana; CoreDNS, namespaces, nombres cortos, FQDN y search domains; Services ClusterIP/NodePort/LoadBalancer/ExternalName, endpoints y EndpointSlices; Ingress en capa 7 con ingress-nginx y anotaciones de ALB; scheduling con nodeSelector, afinidad requerida/preferida, afinidad y antiafinidad entre Pods y topologyKey por nodo y zona. |
+| **Resultado de aprendizaje** | Seguir el tráfico Pod→Pod, Service e Ingress y controlar dónde se programa cada Pod. |
+| **Actividad práctica** | Desplegar EKS con Terraform; comprobar DNS y aislamiento por namespaces; exponer con Services e Ingress; repartir réplicas con afinidad y comprobar la resistencia a la caída de un nodo o zona. |
+| **Requisitos de preparación** | Permisos y cuotas Academy, Terraform, clúster de respaldo, CNI y controlador de entrada; verificar costes y limpieza. |
+| **Contenido complementario** | Taints y tolerations (inicio de la sesión 12), NetworkPolicy, CNI alternativos y Gateway API. |
 
 <a id="sesion-12"></a>
 
-### 12 · Kubernetes gestionado: AKS y GKE
+### 12 · AKS y acceso seguro: autenticación, RBAC y OIDC
 
 **M4 · Rael Garcia · 3 horas · Concentración 🟡 Media**
 
 | Apartado | Contenido |
 |---|---|
-| **Cobertura requerida** | AKS y GKE, identidad, redes, cómputo, almacenamiento y registros; control plane, identidad de workloads, pools, actualizaciones, responsabilidad operativa y GKE Standard/Autopilot. Reservar 15–20 minutos por proveedor para consultas, filtros, presupuestos, alertas y limpieza en Azure Cost Management y GCP Cloud Billing; facturación retrasada y presupuestos que no detienen gasto. Revisar costes de control plane, nodos, balanceadores, discos y tráfico. |
-| **Resultado de aprendizaje** | Comparar Kubernetes gestionado en Azure y GCP con EKS. |
-| **Actividad práctica** | Demostraciones preparadas en cuentas docentes; comparar, identificar costes y comprobar limpieza sin exigir despliegues del alumnado. |
-| **Requisitos de preparación** | Cuentas docentes, permisos, cuotas y entornos AKS/GKE preparados. |
-| **Contenido complementario** | Instalación independiente, operación avanzada y comparación opcional con kOps. |
+| **Cobertura requerida** | AKS con Terraform: identidad, redes, cómputo, almacenamiento y registros; autenticación con Entra ID, kubeconfig, ServiceAccounts y Workload Identity; autorización con Role/RoleBinding, ClusterRole/ClusterRoleBinding, OIDC y admisión conceptual; taints y tolerations. Reservar 15–20 minutos para Azure Cost Management: consultas, filtros, presupuestos, alertas y limpieza; control plane, nodos, balanceadores, discos y tráfico. |
+| **Resultado de aprendizaje** | Desplegar AKS, distinguir autenticación de autorización y cerrar el bloque de scheduling. |
+| **Actividad práctica** | Crear AKS, autenticarse, comprobar operaciones permitidas y denegadas con RBAC, aplicar taints y tolerations, identificar costes y comprobar la limpieza. |
+| **Requisitos de preparación** | Cuenta Azure con cuotas y permisos, Terraform, kubectl y ejemplos RBAC preparados. |
+| **Contenido complementario** | AKS avanzado, OIDC avanzado y comparación AKS/GKE/EKS. |
 
 <a id="sesion-13"></a>
 

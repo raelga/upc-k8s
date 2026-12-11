@@ -10,7 +10,7 @@ UPC School · Curso 305300 · Live online · Castellano · 12 ECTS.
 
 Dirigido a perfiles junior con conocimientos básicos de Linux, redes y scripting. Tres sesiones de contenedores preparan el paso a Kubernetes. AWS concentra el laboratorio guiado principal de IaC; Azure y GCP se trabajan mediante comparaciones y demostraciones preparadas, no mediante dos despliegues completos del alumnado. Se introducen identidad, redes, cómputo, almacenamiento y registros, y su aprovisionamiento como código. Python se practica en proveedores y está previsto para validación de servicios; Bash en pipelines y Go en operators. La IA apoya la escritura y revisión de código.
 
-Una aplicación Python de dos servicios conecta contenedores, Kubernetes, observabilidad, CI/GitOps, entrega y escalado. Laboratorios guiados con configuraciones preparadas; permisos, cuotas y costes comprobados; limpieza de recursos al finalizar. Se utiliza un clúster EKS preparado en networking y se comparan demostraciones preparadas de AKS y GKE. M6 combina conceptos, comparación y demostraciones; operators tiene una clase completa. Los secretos se entregan mediante mecanismos externos y no se guardan en repositorios ni en el estado de Terraform.
+Una aplicación Python de dos servicios conecta contenedores, Kubernetes, observabilidad, CI/GitOps, entrega y escalado. Laboratorios guiados con configuraciones preparadas; permisos, cuotas y costes comprobados; limpieza de recursos al finalizar. Se despliegan clústeres con kOps, EKS y GKE mediante Terraform y se trabaja AKS con demostraciones preparadas. M6 combina conceptos, comparación y demostraciones; operators tiene una clase completa. Los secretos se entregan mediante mecanismos externos y no se guardan en repositorios ni en el estado de Terraform.
 
 Para AWS Academy se requiere invitación y acceso al curso antes de la sesión 1. El docente verifica previamente el entorno real asignado, sus instrucciones, permisos, cuotas y límites, sin asumir un tipo concreto de laboratorio. Al finalizar la sesión 1, o como prerrequisito antes de la 4, valida el entorno de contenedores: runtime disponible o instalado cuando esté permitido, acceso al registro y restricciones del laboratorio. Las sesiones 4–5 se ejecutan en ese entorno Academy preparado, no en un entorno local independiente. Las sesiones 2–3 de cloud e IaC preceden a ambas sesiones de contenedores.
 
@@ -182,57 +182,57 @@ M3 abarca las sesiones 4–10 y suma 7 sesiones · 21h · 2 ECTS.
 
 **Ampliación opcional:** Selectores y adopción de Pods, rolling update manual con ReplicaSets, scheduling y estrategias de despliegue.
 
-### Sesión 9 · Aplicaciones en Kubernetes
+### Sesión 9 · Aplicaciones y almacenamiento en Kubernetes
 
 **Fecha:** 01/12/2026 · 18:00–21:00 · **Docente:** Rael Garcia.
 
 **Objetivo:** Gestionar aplicaciones y su configuración con distintos controladores, comprendiendo la persistencia necesaria para workloads con estado.
 
-**Contenido principal:** Deployments, DaemonSets y StatefulSets; Jobs y CronJobs; ConfigMaps y Secrets. Retomar en contexto de las aplicaciones con estado los volúmenes, PV/PVC, StorageClass, aprovisionamiento dinámico, CSI y afinidad relevante para almacenamiento.
+**Contenido principal:** kOps y grupos de nodos; Deployments, DaemonSets y StatefulSets; Jobs y CronJobs; ConfigMaps y Secrets. Retomar en contexto de las aplicaciones con estado los volúmenes, PV/PVC, StorageClass, aprovisionamiento dinámico, CSI y afinidad relevante para almacenamiento.
 
-**Práctica / evidencia:** Actualizar una aplicación con Deployment y configurar ConfigMaps y Secrets; abordar DaemonSets, StatefulSets, Jobs y CronJobs mediante práctica guiada o demostración docente. Retomar persistencia para una aplicación con estado, recrear un Pod y verificar datos y comportamiento.
+**Práctica / evidencia:** Desplegar el clúster con kOps y actualizar una aplicación con Deployment y ConfigMaps y Secrets; abordar DaemonSets, StatefulSets, Jobs y CronJobs mediante práctica guiada o demostración docente. Retomar persistencia para una aplicación con estado, recrear un Pod y verificar datos y comportamiento.
 
-**Ampliación:** Actualización en vivo de ConfigMap, práctica adicional de Jobs y CronJobs, snapshots/cloning y afinidad avanzada.
+**Ampliación:** Actualización en vivo de ConfigMap, práctica adicional de Jobs y CronJobs, snapshots/cloning y comparación de drivers de almacenamiento.
 
-### Sesión 10 · EKS y networking en Kubernetes
+### Sesión 10 · GKE con Terraform: clúster, node pools y workloads
 
 **Fecha:** 03/12/2026 · 18:00–21:00 · **Docente:** Rael Garcia.
 
-**Objetivo:** Seguir tráfico entre Pods, descubrir servicios y exponer la aplicación.
+**Objetivo:** Desplegar y operar un clúster de GKE con Terraform, comparando node pools y workloads con EKS y kOps.
 
-**Contenido principal:** EKS, CNI, Services, CoreDNS, Gateway API, Ingress y NetworkPolicy.
+**Contenido principal:** GKE zonal con Terraform: VPC, subred, control plane gestionado y kubeconfig; node pools, autoescalado y creación de un pool adicional con etiquetas; cuentas de servicio e identidad de workloads; StatefulSets, DaemonSets, Jobs/CronJobs y almacenamiento persistente; costes de control plane, nodos, discos, balanceadores y tráfico con revisión de GCP Cloud Billing.
 
-**Práctica / evidencia:** Desplegar EKS con Terraform y exponer la aplicación; explicar el recorrido de red y aplicar políticas. Disponer de un clúster preparado como respaldo.
+**Práctica / evidencia:** Crear el clúster y un pool adicional con Terraform; desplegar StatefulSets, DaemonSets y Jobs; comprobar volúmenes y nodos, revisar costes y destruir la infraestructura.
 
-**Ampliación:** Comparación de CNI y rutas avanzadas.
+**Ampliación:** GKE Standard frente a Autopilot, identidad de workloads avanzada y comparación con EKS/kOps.
 
 ## M4 · Kubernetes en Producción y Ecosistema Cloud Native
 
 5 sesiones · 15h · 2 ECTS.
 
-### Sesión 11 · Construcción y seguridad de un clúster Kubernetes
+### Sesión 11 · Networking en Kubernetes: servicios, DNS, Ingress y afinidad
 
 **Fecha:** 10/12/2026 · 18:00–21:00 · **Docente:** Rael Garcia.
 
-**Objetivo:** Comprender cómo se ensamblan y autentican los componentes y distinguir autenticación de autorización.
+**Objetivo:** Seguir el tráfico Pod→Pod, Service e Ingress y controlar dónde se programa cada Pod.
 
-**Contenido principal:** PKI, etcd, kube-apiserver, scheduler, controller-manager, kubelet, runtime y kube-proxy; unión de nodos y TLS bootstrapping; kubeconfig, certificados, tokens, ServiceAccounts, RBAC, OIDC y admisión conceptual.
+**Contenido principal:** CNI, kube-proxy y red plana de Pods; CoreDNS, namespaces, nombres cortos, FQDN y search domains; Services ClusterIP, NodePort, LoadBalancer y ExternalName, endpoints y EndpointSlices; Ingress en capa 7 con ingress-nginx y anotaciones de ALB; scheduling con nodeSelector, afinidad requerida y preferida, afinidad y antiafinidad entre Pods, topologyKey por nodo y por zona de disponibilidad.
 
-**Práctica / evidencia:** Arrancar un clúster reducido con material preparado, unir un nodo, ejecutar un Pod y comprobar una operación permitida y otra denegada.
+**Práctica / evidencia:** Desplegar EKS con Terraform; comprobar DNS y aislamiento por namespaces con la API de gatos; exponer con Services e Ingress; repartir réplicas con afinidad y antiafinidad y comprobar la resistencia a la caída de un nodo o de una zona.
 
-**Ampliación:** Kubernetes the hard way completo, HA, recuperación e integración OIDC avanzada.
+**Ampliación:** Taints y tolerations (inicio de la sesión 12), NetworkPolicy, CNI alternativos y Gateway API.
 
-### Sesión 12 · Kubernetes gestionado: AKS y GKE
+### Sesión 12 · AKS y acceso seguro: autenticación, RBAC y OIDC
 
 **Fecha:** 15/12/2026 · 18:00–21:00 · **Docente:** Rael Garcia.
 
-**Objetivo:** Comparar EKS, AKS y GKE mediante demostraciones preparadas.
+**Objetivo:** Desplegar AKS y distinguir autenticación de autorización, cerrando el bloque de scheduling.
 
-**Contenido principal:** Identidad, redes, cómputo, almacenamiento y registros de Azure y GCP; control plane, identidad de workloads, networking, pools de nodos, actualizaciones y responsabilidad operativa; GKE Standard y Autopilot. Dedicar 15–20 minutos por proveedor a Azure Cost Management y GCP Cloud Billing: consultas, filtros, presupuestos, alertas y limpieza. Revisar costes de control plane, nodos, balanceadores, discos y tráfico; la facturación puede retrasarse y los presupuestos no detienen el gasto.
+**Contenido principal:** AKS con Terraform: identidad, redes, cómputo, almacenamiento y registros; autenticación con Entra ID, kubeconfig, ServiceAccounts y Workload Identity; autorización con Role/RoleBinding, ClusterRole/ClusterRoleBinding, OIDC y admisión conceptual; taints y tolerations para cerrar scheduling. Dedicar 15–20 minutos a Azure Cost Management: consultas, filtros, presupuestos, alertas y limpieza. Revisar costes de control plane, nodos, balanceadores, discos y tráfico; la facturación puede retrasarse y los presupuestos no detienen el gasto.
 
-**Práctica / evidencia:** Demostraciones preparadas de AKS y GKE en cuentas docentes, comparación con EKS, identificación de recursos facturables y comprobación de limpieza; no se exigen despliegues completos del alumnado.
+**Práctica / evidencia:** Crear AKS, autenticarse, comprobar operaciones permitidas y denegadas con RBAC, aplicar taints y tolerations, identificar recursos facturables y comprobar la limpieza.
 
-**Ampliación opcional:** Instalación independiente y operación avanzada de AKS y GKE; comparación con un clúster AWS autogestionado mediante kOps.
+**Ampliación:** AKS avanzado, OIDC avanzado y comparación AKS/GKE/EKS.
 
 ### Sesión 13 · Configuración y empaquetado de aplicaciones: Kustomize y Helm
 
@@ -593,13 +593,12 @@ Material complementario para profundizar mediante trabajo autónomo o formación
 - **Sesión 3 · AWS WordPress:** Despliegues independientes adicionales y diseño avanzado de módulos.
 - **Sesión 4 · Contenedores desde cero: namespaces, cgroups y runtime:** Catálogo de runtimes alternativos y builds in-cluster; firma/SBOM como extras, escaneo se concreta en el pipeline Tekton.
 - **Sesión 5 · Contenedores II: Docker, sistema de ficheros, redes, volúmenes y Compose:** Optimización avanzada de imágenes y escenarios complejos de Compose y diagnóstico.
-- **Sesión 6 · Arquitectura de Kubernetes:** Integración OIDC avanzada; el montaje interno se aborda en la sesión de clúster desde cero.
-- **Sesión 7 · Aplicaciones en Kubernetes: workloads, configuración y recursos:** Catálogo exhaustivo de controladores y scheduling avanzado.
-- **Sesión 9 · Aplicaciones en Kubernetes:** Snapshots/cloning avanzados; comparación exhaustiva de drivers y afinidad avanzada.
-- **EKS y networking en Kubernetes:** Instalación/comparación de múltiples CNI; catálogo completo de rutas; networking avanzado se desarrolla con Traefik/Istio.
-- **Sesión 10 · Construcción de un clúster Kubernetes componente a componente:** Kubernetes the hard way completo sin ayudas; operación HA y recuperación avanzada.
-- **Sesión 11 · Kubernetes en Azure: AKS:** Instalación independiente y operación avanzada de AKS; comparación opcional con un clúster AWS autogestionado mediante kOps.
-- **Sesión 12 · Kubernetes en GCP: GKE:** Instalación independiente y operación avanzada de GKE; catálogo de add-ons.
+- **Sesión 6 · Arquitectura de Kubernetes:** Integración OIDC avanzada; la construcción práctica del clúster se aborda con kOps, EKS y GKE.
+- **Sesión 7 · Aplicaciones en Kubernetes: workloads, configuración y recursos:** Catálogo exhaustivo de controladores y límites de recursos.
+- **Sesión 9 · Aplicaciones y almacenamiento en Kubernetes:** Snapshots/cloning avanzados y comparación exhaustiva de drivers de almacenamiento.
+- **Sesión 10 · GKE con Terraform:** GKE Standard/Autopilot, identidad de workloads avanzada y comparación con EKS/kOps.
+- **Sesión 11 · Networking en Kubernetes:** NetworkPolicy, CNI alternativos, Gateway API y rutas avanzadas; el service mesh se desarrolla con Traefik/Istio.
+- **Sesión 12 · AKS y acceso seguro:** AKS avanzado, OIDC avanzado y comparación AKS/GKE/EKS.
 - **Sesión 13 · Configuración y empaquetado de aplicaciones: Kustomize y Helm:** Creación de charts complejos desde cero y catálogo de plugins.
 - **Sesión 14 · Desarrollo de operators: Go y Kubebuilder/Operator SDK:** Curso Go, Cobra/Viper, concurrencia avanzada y operator desarrollado desde cero.
 - **Sesión 15 · Infraestructura declarativa: DNS, certificados y recursos cloud:** DNSSEC/DoH, operación DNS avanzada, Crossplane Compositions/XRDs avanzados y Composition Functions.
