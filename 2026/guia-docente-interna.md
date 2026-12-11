@@ -221,7 +221,7 @@ La distribución de M1 es: sesión 1, 3h; sesión 2, 1h de Python e IA; sesión 
 
 | Apartado | Contenido |
 |---|---|
-| **Cobertura requerida** | Ingress y Gateway API (GatewayClass, Gateway, HTTPRoute); controladores Traefik, GKE Ingress/Gateway y AWS Load Balancer Controller; application bundles de 04.8-application-bundles con Kustomize, Helm y operadores; estrategias de 05-deployment-strategies: recreate, ramped, blue/green, canary, A/B y shadow. |
+| **Cobertura requerida** | Ingress y Gateway API (GatewayClass, Gateway, HTTPRoute); controladores Traefik, GKE Ingress/Gateway y AWS Load Balancer Controller; application bundles de 04.8-application-bundles con Kustomize, Helm y operadores; estrategias de 06-Deployment-Strategies: recreate, ramped, blue/green, canary, A/B y shadow. |
 | **Resultado de aprendizaje** | Publicar aplicaciones con Ingress y Gateway en EKS/GKE, empaquetarlas y comparar estrategias de despliegue. |
 | **Actividad práctica** | Desplegar Ingress y Gateway en GKE y EKS; empaquetar con Kustomize y Helm; recorrer las estrategias y observar el tráfico. |
 | **Requisitos de preparación** | Clústeres EKS y GKE, controladores de Ingress, Traefik, Gateway API CRDs, Helm y manifiestos de 04.8 y 05 preparados; comprobar costes y limpieza. |

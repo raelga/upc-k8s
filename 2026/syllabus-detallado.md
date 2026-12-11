@@ -228,7 +228,7 @@ M3 abarca las sesiones 4–10 y suma 7 sesiones · 21h · 2 ECTS.
 
 **Objetivo:** Repasar Ingress y Gateway API en EKS y GKE, empaquetar aplicaciones y comparar estrategias de despliegue.
 
-**Contenido principal:** Ingress y Gateway API: GatewayClass, Gateway y HTTPRoute, rutas por host y path. Controladores y proxies con Traefik, GKE Ingress/Gateway y AWS Load Balancer Controller en EKS. Application bundles de `04.8-application-bundles`: Kustomize (bases y overlays), Helm (charts y values) y operadores. Estrategias de `05-deployment-strategies`: recreate, ramped, blue/green, canary, A/B testing y shadow, con monitorización y criterios de elección.
+**Contenido principal:** Ingress y Gateway API: GatewayClass, Gateway y HTTPRoute, rutas por host y path. Controladores y proxies con Traefik, GKE Ingress/Gateway y AWS Load Balancer Controller en EKS. Application bundles de `04.8-application-bundles`: Kustomize (bases y overlays), Helm (charts y values) y operadores. Estrategias de `06-Deployment-Strategies`: recreate, ramped, blue/green, canary, A/B testing y shadow, con monitorización y criterios de elección.
 
 **Práctica / evidencia:** Desplegar Ingress y Gateway en GKE y EKS con Traefik y los controladores nativos; empaquetar la aplicación con Kustomize y Helm; recorrer las estrategias de despliegue y observar el tráfico.
 

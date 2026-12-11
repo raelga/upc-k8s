@@ -253,7 +253,7 @@
         "Estrategias de despliegue: recreate, ramped, blue/green, canary, A/B testing y shadow",
         "Monitorización de las estrategias y criterios para elegir una"
       ],
-      "lab": "Desplegar Ingress y Gateway en GKE y EKS con Traefik y los controladores nativos; empaquetar la aplicación con Kustomize y Helm; recorrer las estrategias de despliegue de 05-deployment-strategies.",
+      "lab": "Desplegar Ingress y Gateway en GKE y EKS con Traefik y los controladores nativos; empaquetar la aplicación con Kustomize y Helm; recorrer las estrategias de despliegue de 06-Deployment-Strategies.",
       "extras": "Gateway API avanzada, service mesh con Istio y entrega progresiva con Argo Rollouts",
       "date": "2026-12-15",
       "transversal_contents": []
