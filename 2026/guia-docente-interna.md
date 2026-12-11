@@ -33,8 +33,8 @@ La distribución de M1 es: sesión 1, 3h; sesión 2, 1h de Python e IA; sesión 
 - [09 · Aplicaciones y almacenamiento en Kubernetes](#sesion-09) — M3
 - [10 · GKE con Terraform: clúster, node pools y workloads](#sesion-10) — M3
 - [11 · EKS y networking en Kubernetes: servicios, DNS, Ingress y afinidad](#sesion-11) — M4
-- [12 · AKS y acceso seguro: autenticación, RBAC y OIDC](#sesion-12) — M4
-- [13 · Configuración y empaquetado de aplicaciones: Kustomize y Helm](#sesion-13) — M4
+- [12 · Networking avanzado y application bundles: Gateway API, Helm y Kustomize](#sesion-12) — M4
+- [13 · Kubernetes desde cero: construcción del clúster componente a componente](#sesion-13) — M4
 - [14 · Desarrollo de operators: Go y Kubebuilder/Operator SDK](#sesion-14) — M6
 - [15 · Infraestructura declarativa: DNS, certificados y recursos cloud](#sesion-15) — M4
 - [16 · Gestión de secretos externos: Vault y External Secrets Operator](#sesion-16) — M4
@@ -215,32 +215,31 @@ La distribución de M1 es: sesión 1, 3h; sesión 2, 1h de Python e IA; sesión 
 
 <a id="sesion-12"></a>
 
-### 12 · AKS y acceso seguro: autenticación, RBAC y OIDC
+### 12 · Networking avanzado y application bundles: Gateway API, Helm y Kustomize
 
 **M4 · Rael Garcia · 3 horas · Concentración 🟡 Media**
 
 | Apartado | Contenido |
 |---|---|
-| **Cobertura requerida** | AKS con Terraform: identidad, redes, cómputo, almacenamiento y registros; autenticación con Entra ID, kubeconfig, ServiceAccounts y Workload Identity; autorización con Role/RoleBinding, ClusterRole/ClusterRoleBinding, OIDC y admisión conceptual; taints y tolerations. Reservar 15–20 minutos para Azure Cost Management: consultas, filtros, presupuestos, alertas y limpieza; control plane, nodos, balanceadores, discos y tráfico. |
-| **Resultado de aprendizaje** | Desplegar AKS, distinguir autenticación de autorización y cerrar el bloque de scheduling. |
-| **Actividad práctica** | Crear AKS, autenticarse, comprobar operaciones permitidas y denegadas con RBAC, aplicar taints y tolerations, identificar costes y comprobar la limpieza. |
-| **Requisitos de preparación** | Cuenta Azure con cuotas y permisos, Terraform, kubectl y ejemplos RBAC preparados. |
-| **Contenido complementario** | AKS avanzado, OIDC avanzado y comparación AKS/GKE/EKS. |
+| **Cobertura requerida** | Ingress y Gateway API (GatewayClass, Gateway, HTTPRoute); controladores Traefik, GKE Ingress/Gateway y AWS Load Balancer Controller; application bundles de 04.8-application-bundles con Kustomize, Helm y operadores; estrategias de 05-deployment-strategies: recreate, ramped, blue/green, canary, A/B y shadow. |
+| **Resultado de aprendizaje** | Publicar aplicaciones con Ingress y Gateway en EKS/GKE, empaquetarlas y comparar estrategias de despliegue. |
+| **Actividad práctica** | Desplegar Ingress y Gateway en GKE y EKS; empaquetar con Kustomize y Helm; recorrer las estrategias y observar el tráfico. |
+| **Requisitos de preparación** | Clústeres EKS y GKE, controladores de Ingress, Traefik, Gateway API CRDs, Helm y manifiestos de 04.8 y 05 preparados; comprobar costes y limpieza. |
+| **Contenido complementario** | Gateway API avanzada, Istio y Argo Rollouts. |
 
 <a id="sesion-13"></a>
 
-### 13 · Configuración y empaquetado de aplicaciones: Kustomize y Helm
+### 13 · Kubernetes desde cero: construcción del clúster componente a componente
 
 **M4 · Rael Garcia · 3 horas · Concentración 🟡 Media**
 
 | Apartado | Contenido |
 |---|---|
-| **Cobertura requerida** | • Application bundles: Helm y Kustomize. |
-| **Resultado de aprendizaje** | Adaptar manifiestos y usar paquetes existentes. |
-| **Actividad práctica** | Adaptar la aplicación a dos entornos e instalar/configurar un chart, distinguiendo chart, operator y recursos gestionados. |
-| **Alcance y profundidad** | Usar el caso común y el material preparado; priorizar comprobación del comportamiento frente a instalación exhaustiva. |
-| **Requisitos de preparación** | Helm/Kustomize, manifiestos de aplicación y chart de ejemplo disponibles. |
-| **Contenido complementario** | Creación de charts complejos desde cero y catálogo de plugins. |
+| **Cobertura requerida** | Instancia con Terraform, Docker y binarios; etcd, kube-apiserver, kubectl y objetos vía API; kube-controller-manager, kube-scheduler, kubelet y kube-proxy; Service, endpoints y rollout; kubeconfig y certificados. |
+| **Resultado de aprendizaje** | Comprender el ensamblaje de Kubernetes arrancando sus componentes manualmente. |
+| **Actividad práctica** | Seguir 06-from-scratch: etcd, API server, objetos, controller-manager, scheduler, kubelet, kube-proxy, Service y rollout. |
+| **Requisitos de preparación** | Cuenta AWS Academy, Terraform, instancia, binarios y material del laboratorio 06; comprobar costes y limpieza. |
+| **Contenido complementario** | Alta disponibilidad, TLS bootstrapping, RBAC/OIDC y recuperación avanzada. |
 
 <a id="sesion-14"></a>
 

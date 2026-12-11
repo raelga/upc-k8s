@@ -242,37 +242,38 @@
     {
       "number": 12,
       "module": "M4",
-      "title": "AKS y acceso seguro: autenticación, RBAC y OIDC",
+      "title": "Networking avanzado y application bundles: Gateway API, Helm y Kustomize",
       "teacher": "Rael Garcia",
       "load": "amarillo",
-      "objective": "Desplegar AKS y distinguir autenticación de autorización, cerrando el bloque de scheduling.",
+      "objective": "Repasar Ingress y Gateway API en EKS y GKE, empaquetar aplicaciones y comparar estrategias de despliegue.",
       "contents": [
-        "AKS con Terraform: identidad, redes, cómputo, almacenamiento y registros",
-        "Autenticación con Entra ID, kubeconfig, ServiceAccounts y Workload Identity",
-        "Autorización: Role/RoleBinding, ClusterRole/ClusterRoleBinding, OIDC y admisión conceptual",
-        "Cierre de scheduling: taints y tolerations",
-        "Azure Cost Management: 15–20 minutos para consultas, filtros, presupuestos, alertas y limpieza; control plane, nodos, balanceadores, discos y tráfico"
+        "Ingress y Gateway API: GatewayClass, Gateway, HTTPRoute, rutas por host y path",
+        "Controladores y proxies: Traefik, GKE Ingress/Gateway y AWS Load Balancer Controller en EKS",
+        "Application bundles: Kustomize (bases y overlays), Helm (charts y values) y operadores",
+        "Estrategias de despliegue: recreate, ramped, blue/green, canary, A/B testing y shadow",
+        "Monitorización de las estrategias y criterios para elegir una"
       ],
-      "lab": "Crear AKS, autenticarse, comprobar operaciones permitidas y denegadas con RBAC, aplicar taints y tolerations, identificar recursos facturables y comprobar la limpieza.",
-      "extras": "AKS avanzado, OIDC avanzado y comparación AKS/GKE/EKS",
+      "lab": "Desplegar Ingress y Gateway en GKE y EKS con Traefik y los controladores nativos; empaquetar la aplicación con Kustomize y Helm; recorrer las estrategias de despliegue de 05-deployment-strategies.",
+      "extras": "Gateway API avanzada, service mesh con Istio y entrega progresiva con Argo Rollouts",
       "date": "2026-12-15",
       "transversal_contents": []
     },
     {
       "number": 13,
       "module": "M4",
-      "title": "Configuración y empaquetado de aplicaciones: Kustomize y Helm",
+      "title": "Kubernetes desde cero: construcción del clúster componente a componente",
       "teacher": "Rael Garcia",
       "load": "amarillo",
-      "objective": "Adaptar manifiestos y usar paquetes existentes",
+      "objective": "Comprender cómo se ensamblan los componentes de Kubernetes arrancándolos manualmente.",
       "contents": [
-        "Bases, overlays y patches",
-        "charts, values, templates y releases",
-        "uso combinado de render Helm y Kustomize",
-        "chart que instala un operator"
+        "Instancia con Terraform, Docker y binarios de Kubernetes",
+        "etcd, kube-apiserver, kubectl y creación de objetos a través de la API",
+        "kube-controller-manager, kube-scheduler, kubelet y kube-proxy",
+        "Service, endpoints y rollout de una aplicación",
+        "kubeconfig y certificados; RBAC y OIDC como ampliación"
       ],
-      "lab": "Adaptar la aplicación a dos entornos e instalar/configurar un chart, distinguiendo chart, operator y recursos gestionados",
-      "extras": "Creación de charts complejos desde cero y catálogo de plugins",
+      "lab": "Seguir 06-from-scratch: arrancar etcd y el API server, crear objetos, incorporar controller-manager, scheduler, kubelet y kube-proxy, exponer un Service y ejecutar un rollout.",
+      "extras": "Alta disponibilidad, TLS bootstrapping, RBAC/OIDC y recuperación avanzada",
       "date": "2026-12-17",
       "transversal_contents": []
     },

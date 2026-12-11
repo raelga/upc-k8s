@@ -34,7 +34,7 @@ Las sesiones 1 y 30 son compartidas por René Serral y Rael Garcia. Cada una sum
 
 Dirigido a perfiles junior con conocimientos básicos de Linux, redes y scripting. Tres sesiones de contenedores preparan el paso a Kubernetes. AWS concentra el laboratorio guiado principal de IaC; Azure y GCP se trabajan mediante comparaciones y demostraciones preparadas, no mediante dos despliegues completos del alumnado. Se introducen identidad, redes, cómputo, almacenamiento y registros, y su aprovisionamiento como código. Python se practica en proveedores y está previsto para validación de servicios; Bash en pipelines; Go en el ejemplo de operator. La IA apoya la escritura y revisión de código.
 
-Una aplicación Python de dos servicios conecta contenedores, Kubernetes, observabilidad, CI/GitOps, entrega y escalado. Laboratorios guiados con configuraciones preparadas; permisos, cuotas y costes comprobados; limpieza de recursos al finalizar. Se despliegan clústeres con kOps, EKS y GKE mediante Terraform y se trabaja AKS con demostraciones preparadas. M6 combina conceptos, comparación y demostraciones; operators tiene una clase completa. Los secretos se entregan mediante mecanismos externos y no se guardan en repositorios ni en el estado de Terraform.
+Una aplicación Python de dos servicios conecta contenedores, Kubernetes, observabilidad, CI/GitOps, entrega y escalado. Laboratorios guiados con configuraciones preparadas; permisos, cuotas y costes comprobados; limpieza de recursos al finalizar. Se despliegan clústeres con kOps, EKS y GKE mediante Terraform y se comparan sus servicios de red y balanceadores. M6 combina conceptos, comparación y demostraciones; operators tiene una clase completa. Los secretos se entregan mediante mecanismos externos y no se guardan en repositorios ni en el estado de Terraform.
 
 La sesión 1 incluye, dentro de sus 3h de M1 y con docencia compartida, una presentación guiada de AWS Academy y del ciclo de trabajo del laboratorio asignado, sin asumir un tipo concreto de laboratorio. Se requiere invitación y acceso al curso; el docente comprueba previamente el entorno real, sus permisos, cuotas y límites. Se distinguen contenidos del curso y entorno de laboratorio, acceso temporal a la consola, estado del laboratorio y operaciones de inicio, parada y finalización disponibles; persistencia y limpieza se rigen por sus instrucciones, sin garantías universales de conservación ni de gasto. Al finalizar la sesión 1, o como prerrequisito antes de la 4, el docente valida el entorno Academy para contenedores: runtime disponible o instalado cuando esté permitido, acceso al registro y restricciones del laboratorio. Las sesiones 4–5 se ejecutan en ese entorno preparado, no en un entorno local independiente. Las sesiones 2–3 de cloud e IaC preceden a ambas sesiones de contenedores.
 
@@ -44,9 +44,9 @@ La sesión 8 abordó probes, ReplicaSets y almacenamiento. La sesión 9 consolid
 
 ## Costes y control del consumo cloud
 
-AWS reserva 15–20 minutos en la sesión 2 para facturación, filtros, presupuestos/alertas y limpieza. La sesión 10 revisa GCP Cloud Billing al desplegar GKE y la sesión 12 dedica 15–20 minutos a Azure Cost Management; se explican el retraso de la facturación y que los presupuestos no detienen el gasto.
+AWS reserva 15–20 minutos en la sesión 2 para facturación, filtros, presupuestos/alertas y limpieza. La sesión 10 revisa GCP Cloud Billing al desplegar GKE; se explica el retraso de la facturación, los presupuestos y su efecto sobre el gasto.
 
-En GKE (sesión 10) y AKS (sesión 12) se revisa el coste de control plane, nodos, balanceadores, discos y tráfico.
+En GKE (sesión 10) y EKS (sesión 11) se revisa el coste de control plane, nodos, balanceadores, discos y tráfico.
 
 ## M1 · Formación transversal y créditos
 
@@ -78,8 +78,8 @@ Las horas compartidas no se suman de nuevo al total. La docencia corresponde al 
 | 9 | M3 | Aplicaciones y almacenamiento en Kubernetes | Rael Garcia |
 | 10 | M3 | GKE con Terraform: clúster, node pools y workloads | Rael Garcia |
 | 11 | M4 | EKS y networking en Kubernetes: servicios, DNS, Ingress y afinidad | Rael Garcia |
-| 12 | M4 | AKS y acceso seguro: autenticación, RBAC y OIDC | Rael Garcia |
-| 13 | M4 | Configuración y empaquetado de aplicaciones: Kustomize y Helm | Rael Garcia |
+| 12 | M4 | Networking avanzado y application bundles: Gateway API, Helm y Kustomize | Rael Garcia |
+| 13 | M4 | Kubernetes desde cero: construcción del clúster componente a componente | Rael Garcia |
 | 14 | M6 + M1 | Desarrollo de operators: Go y Kubebuilder/Operator SDK | Rael Garcia |
 | 15 | M4 | Infraestructura declarativa: DNS, certificados y recursos cloud | Rael Garcia |
 | 16 | M4 | Gestión de secretos externos: Vault y External Secrets Operator | Rael Garcia |

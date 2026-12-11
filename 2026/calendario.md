@@ -28,8 +28,8 @@
 | Mar 01/12 | 9 | Aplicaciones y almacenamiento en Kubernetes <br><sub>kOps, ConfigMaps y Secrets, Deployments, StatefulSets, Jobs/CronJobs y persistencia.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |
 | Jue 03/12 | 10 | GKE con Terraform: clúster, node pools y workloads <br><sub>GKE zonal, node pool adicional, StatefulSets, DaemonSets, Jobs y costes.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |
 | Jue 10/12 | 11 | EKS y networking en Kubernetes: servicios, DNS, Ingress y afinidad <br><sub>CNI, kube-proxy, CoreDNS, tipos de Service, Ingress y scheduling.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |
-| Mar 15/12 | 12 | AKS y acceso seguro: autenticación, RBAC y OIDC <br><sub>AKS, identidad, autorización y cierre de scheduling con taints/tolerations; 15–20 min de Azure Cost Management.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |
-| Jue 17/12 | 13 | Configuración y empaquetado de aplicaciones: Kustomize y Helm | [Rael Garcia](https://www.linkedin.com/in/rael/) |
+| Mar 15/12 | 12 | Networking avanzado y application bundles: Gateway API, Helm y Kustomize <br><sub>Ingress y Gateway con Traefik, GKE y EKS; app bundles y estrategias de despliegue.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |
+| Jue 17/12 | 13 | Kubernetes desde cero: construcción del clúster componente a componente <br><sub>etcd, API server, controller-manager, scheduler, kubelet y kube-proxy; Service y rollout.</sub> | [Rael Garcia](https://www.linkedin.com/in/rael/) |
 
 **Descanso navideño:** desde el 22 de diciembre; las clases se reanudan el martes 12 de enero.
 

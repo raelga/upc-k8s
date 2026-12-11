@@ -10,7 +10,7 @@ UPC School · Curso 305300 · Live online · Castellano · 12 ECTS.
 
 Dirigido a perfiles junior con conocimientos básicos de Linux, redes y scripting. Tres sesiones de contenedores preparan el paso a Kubernetes. AWS concentra el laboratorio guiado principal de IaC; Azure y GCP se trabajan mediante comparaciones y demostraciones preparadas, no mediante dos despliegues completos del alumnado. Se introducen identidad, redes, cómputo, almacenamiento y registros, y su aprovisionamiento como código. Python se practica en proveedores y está previsto para validación de servicios; Bash en pipelines y Go en operators. La IA apoya la escritura y revisión de código.
 
-Una aplicación Python de dos servicios conecta contenedores, Kubernetes, observabilidad, CI/GitOps, entrega y escalado. Laboratorios guiados con configuraciones preparadas; permisos, cuotas y costes comprobados; limpieza de recursos al finalizar. Se despliegan clústeres con kOps, EKS y GKE mediante Terraform y se trabaja AKS con demostraciones preparadas. M6 combina conceptos, comparación y demostraciones; operators tiene una clase completa. Los secretos se entregan mediante mecanismos externos y no se guardan en repositorios ni en el estado de Terraform.
+Una aplicación Python de dos servicios conecta contenedores, Kubernetes, observabilidad, CI/GitOps, entrega y escalado. Laboratorios guiados con configuraciones preparadas; permisos, cuotas y costes comprobados; limpieza de recursos al finalizar. Se despliegan clústeres con kOps, EKS y GKE mediante Terraform y se comparan sus servicios de red y balanceadores. M6 combina conceptos, comparación y demostraciones; operators tiene una clase completa. Los secretos se entregan mediante mecanismos externos y no se guardan en repositorios ni en el estado de Terraform.
 
 Para AWS Academy se requiere invitación y acceso al curso antes de la sesión 1. El docente verifica previamente el entorno real asignado, sus instrucciones, permisos, cuotas y límites, sin asumir un tipo concreto de laboratorio. Al finalizar la sesión 1, o como prerrequisito antes de la 4, valida el entorno de contenedores: runtime disponible o instalado cuando esté permitido, acceso al registro y restricciones del laboratorio. Las sesiones 4–5 se ejecutan en ese entorno Academy preparado, no en un entorno local independiente. Las sesiones 2–3 de cloud e IaC preceden a ambas sesiones de contenedores.
 
@@ -222,34 +222,29 @@ M3 abarca las sesiones 4–10 y suma 7 sesiones · 21h · 2 ECTS.
 
 **Ampliación:** NetworkPolicy, CNI alternativos y Gateway API.
 
-### Sesión 12 · AKS y acceso seguro: autenticación, RBAC y OIDC
+### Sesión 12 · Networking avanzado y application bundles: Gateway API, Helm y Kustomize
 
 **Fecha:** 15/12/2026 · 18:00–21:00 · **Docente:** Rael Garcia.
 
-**Objetivo:** Desplegar AKS y distinguir autenticación de autorización, cerrando el bloque de scheduling.
+**Objetivo:** Repasar Ingress y Gateway API en EKS y GKE, empaquetar aplicaciones y comparar estrategias de despliegue.
 
-**Contenido principal:** AKS con Terraform: identidad, redes, cómputo, almacenamiento y registros; autenticación con Entra ID, kubeconfig, ServiceAccounts y Workload Identity; autorización con Role/RoleBinding, ClusterRole/ClusterRoleBinding, OIDC y admisión conceptual; taints y tolerations para cerrar scheduling. Dedicar 15–20 minutos a Azure Cost Management: consultas, filtros, presupuestos, alertas y limpieza. Revisar costes de control plane, nodos, balanceadores, discos y tráfico; la facturación puede retrasarse y los presupuestos no detienen el gasto.
+**Contenido principal:** Ingress y Gateway API: GatewayClass, Gateway y HTTPRoute, rutas por host y path. Controladores y proxies con Traefik, GKE Ingress/Gateway y AWS Load Balancer Controller en EKS. Application bundles de `04.8-application-bundles`: Kustomize (bases y overlays), Helm (charts y values) y operadores. Estrategias de `05-deployment-strategies`: recreate, ramped, blue/green, canary, A/B testing y shadow, con monitorización y criterios de elección.
 
-**Práctica / evidencia:** Crear AKS, autenticarse, comprobar operaciones permitidas y denegadas con RBAC, aplicar taints y tolerations, identificar recursos facturables y comprobar la limpieza.
+**Práctica / evidencia:** Desplegar Ingress y Gateway en GKE y EKS con Traefik y los controladores nativos; empaquetar la aplicación con Kustomize y Helm; recorrer las estrategias de despliegue y observar el tráfico.
 
-**Ampliación:** AKS avanzado, OIDC avanzado y comparación AKS/GKE/EKS.
+**Ampliación:** Gateway API avanzada, service mesh con Istio y entrega progresiva con Argo Rollouts.
 
-### Sesión 13 · Configuración y empaquetado de aplicaciones: Kustomize y Helm
+### Sesión 13 · Kubernetes desde cero: construcción del clúster componente a componente
 
 **Fecha:** 17/12/2026 · 18:00–21:00 · **Docente:** Rael Garcia.
 
-**Objetivo:** Adaptar manifiestos y usar paquetes existentes.
+**Objetivo:** Comprender cómo se ensamblan los componentes de Kubernetes arrancándolos manualmente.
 
-**Contenido principal:**
+**Contenido principal:** Instancia con Terraform, Docker y binarios de Kubernetes; etcd, kube-apiserver, kubectl y creación de objetos a través de la API; kube-controller-manager, kube-scheduler, kubelet y kube-proxy; Service, endpoints y rollout de una aplicación; kubeconfig y certificados, con RBAC y OIDC como ampliación.
 
-- Bases, overlays y patches.
-- Charts, values, templates y releases.
-- Uso combinado de render Helm y Kustomize.
-- Chart que instala un operator.
+**Práctica / evidencia:** Seguir `06-from-scratch`: arrancar etcd y el API server, crear objetos, incorporar controller-manager, scheduler, kubelet y kube-proxy, exponer un Service y ejecutar un rollout.
 
-**Práctica / evidencia:** Adaptar la aplicación a dos entornos e instalar/configurar un chart, distinguiendo chart, operator y recursos gestionados.
-
-**Ampliación:** Creación de charts complejos desde cero y catálogo de plugins.
+**Ampliación:** Alta disponibilidad, TLS bootstrapping, RBAC/OIDC y recuperación avanzada.
 
 ## M6 · Operators — sesión intercalada
 
@@ -598,8 +593,8 @@ Material complementario para profundizar mediante trabajo autónomo o formación
 - **Sesión 9 · Aplicaciones y almacenamiento en Kubernetes:** Snapshots/cloning avanzados y comparación exhaustiva de drivers de almacenamiento.
 - **Sesión 10 · GKE con Terraform:** GKE Standard/Autopilot, identidad de workloads avanzada y comparación con EKS/kOps.
 - **Sesión 11 · EKS y networking en Kubernetes:** NetworkPolicy, CNI alternativos, Gateway API y rutas avanzadas; el service mesh se desarrolla con Traefik/Istio.
-- **Sesión 12 · AKS y acceso seguro:** AKS avanzado, OIDC avanzado y comparación AKS/GKE/EKS.
-- **Sesión 13 · Configuración y empaquetado de aplicaciones: Kustomize y Helm:** Creación de charts complejos desde cero y catálogo de plugins.
+- **Sesión 12 · Networking avanzado y application bundles:** Gateway API avanzada, service mesh con Istio y entrega progresiva con Argo Rollouts.
+- **Sesión 13 · Kubernetes desde cero:** Alta disponibilidad, TLS bootstrapping, RBAC/OIDC y recuperación avanzada.
 - **Sesión 14 · Desarrollo de operators: Go y Kubebuilder/Operator SDK:** Curso Go, Cobra/Viper, concurrencia avanzada y operator desarrollado desde cero.
 - **Sesión 15 · Infraestructura declarativa: DNS, certificados y recursos cloud:** DNSSEC/DoH, operación DNS avanzada, Crossplane Compositions/XRDs avanzados y Composition Functions.
 - **Sesión 16 · Gestión de secretos externos: Vault y External Secrets Operator:** HA/auto-unseal y operación Vault en producción; implantación completa de todos los backends; no exponer valores sensibles en Terraform state.
