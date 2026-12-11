@@ -242,7 +242,7 @@ M3 abarca las sesiones 4–10 y suma 7 sesiones · 21h · 2 ECTS.
 
 **Contenido principal:** Instancia con Terraform, Docker y binarios de Kubernetes; etcd, kube-apiserver, kubectl y creación de objetos a través de la API; kube-controller-manager, kube-scheduler, kubelet y kube-proxy; kubeconfig y certificados, con RBAC y OIDC como ampliación.
 
-**Práctica / evidencia:** Seguir `06-from-scratch`: arrancar etcd y el API server, crear objetos, incorporar controller-manager, scheduler, kubelet y kube-proxy.
+**Práctica / evidencia:** Seguir `06-From-Scratch`: arrancar etcd y el API server, crear objetos, incorporar controller-manager, scheduler, kubelet y kube-proxy.
 
 **Ampliación:** Alta disponibilidad, TLS bootstrapping, RBAC/OIDC y recuperación avanzada.
 

@@ -271,7 +271,7 @@
         "kube-controller-manager, kube-scheduler, kubelet y kube-proxy",
         "kubeconfig y certificados; RBAC y OIDC como ampliación"
       ],
-      "lab": "Seguir 06-from-scratch: arrancar etcd y el API server, crear objetos e incorporar controller-manager, scheduler, kubelet y kube-proxy.",
+      "lab": "Seguir 06-From-Scratch: arrancar etcd y el API server, crear objetos e incorporar controller-manager, scheduler, kubelet y kube-proxy.",
       "extras": "Alta disponibilidad, TLS bootstrapping, RBAC/OIDC y recuperación avanzada",
       "date": "2026-12-17",
       "transversal_contents": []

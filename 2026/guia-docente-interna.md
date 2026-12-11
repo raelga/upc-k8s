@@ -237,7 +237,7 @@ La distribución de M1 es: sesión 1, 3h; sesión 2, 1h de Python e IA; sesión 
 |---|---|
 | **Cobertura requerida** | Instancia con Terraform, Docker y binarios; etcd, kube-apiserver, kubectl y objetos vía API; kube-controller-manager, kube-scheduler, kubelet y kube-proxy; kubeconfig y certificados. |
 | **Resultado de aprendizaje** | Comprender el ensamblaje de Kubernetes arrancando sus componentes manualmente. |
-| **Actividad práctica** | Seguir 06-from-scratch: etcd, API server, objetos, controller-manager, scheduler, kubelet y kube-proxy. |
+| **Actividad práctica** | Seguir 06-From-Scratch: etcd, API server, objetos, controller-manager, scheduler, kubelet y kube-proxy. |
 | **Requisitos de preparación** | Cuenta AWS Academy, Terraform, instancia, binarios y material del laboratorio 06; comprobar costes y limpieza. |
 | **Contenido complementario** | Alta disponibilidad, TLS bootstrapping, RBAC/OIDC y recuperación avanzada. |
 
